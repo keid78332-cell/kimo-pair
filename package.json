@@ -1,0 +1,8 @@
+{
+  "name": "kimo-pair",
+  "main": "server.js",
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "express": "latest"
+  }
+}
